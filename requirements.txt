@@ -1,0 +1,16 @@
+# ASGI & API
+fastapi==0.115.*
+uvicorn[standard]==0.30.*
+python-multipart==0.0.9
+pydantic-settings==2.4.*
+
+# ML / 이미지
+torch==2.8.*            # CPU 전용 (초기)
+torchvision==0.23.*
+torchaudio==2.8.*
+Pillow==10.*
+opencv-python==4.10.*   # 선택 (성능/유틸)
+
+# 기타
+loguru==0.7.*
+python-dotenv==1.0.*
